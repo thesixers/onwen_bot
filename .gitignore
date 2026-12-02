@@ -3,3 +3,4 @@ node_modules
 auth
 chulo_logs.txt
 pnpm-lock.yaml
+*_logs.txt
